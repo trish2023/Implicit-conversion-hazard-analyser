@@ -1,4 +1,4 @@
-# conversion-analyzer
+# Implicit Conversion Hazard Analyzer
 
 A Clang LibTooling-based static analyzer that finds implicit type
 conversions in C and C++ source code and scores them by the **risk of the
@@ -30,6 +30,8 @@ how to build and run the tool.
     └── test_mixed.cpp               # several of the above at once
 ```
 
+## Demo Video
+['Watch the demo here'](https://drive.google.com/file/d/1orO-NcozWSyqpDnrpK9NOiCW8s6JFtyX/view?usp=sharing)
 ## Dependencies
 
 * CMake 3.16 or later.
