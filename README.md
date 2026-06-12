@@ -31,7 +31,7 @@ how to build and run the tool.
 ```
 
 ## Demo Video
-['Watch the demo here'](https://drive.google.com/file/d/1orO-NcozWSyqpDnrpK9NOiCW8s6JFtyX/view?usp=sharing)
+['Watch the demo here'](https://drive.google.com/file/d/1NwGKuhF9lwgG3TX-YuyT2A98aZQqSmgG/view?usp=sharing)
 ## Dependencies
 
 * CMake 3.16 or later.
